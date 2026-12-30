@@ -16,9 +16,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0051-n-queens) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Prefix Sum
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Backtracking
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0051-n-queens) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
