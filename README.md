@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0060-permutation-sequence](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
 | [3894-traffic-signal-color](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
@@ -71,4 +72,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0056-merge-intervals) |
+## Recursion
+|  |
+| ------- |
+| [0060-permutation-sequence](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
 <!---LeetCode Topics End-->
