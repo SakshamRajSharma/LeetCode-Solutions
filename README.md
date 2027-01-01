@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
+| [0065-valid-number](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0065-valid-number) |
 | [3894-traffic-signal-color](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
