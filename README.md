@@ -76,4 +76,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0060-permutation-sequence](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0060-permutation-sequence) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
