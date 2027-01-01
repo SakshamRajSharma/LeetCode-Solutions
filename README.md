@@ -84,4 +84,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0278-first-bad-version) |
+## Linked List
+|  |
+| ------- |
+| [0061-rotate-list](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0061-rotate-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0061-rotate-list](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0061-rotate-list) |
 <!---LeetCode Topics End-->
