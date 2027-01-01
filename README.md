@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [3894-traffic-signal-color](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0278-first-bad-version](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 ## Interactive
 |  |
@@ -117,4 +119,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0067-add-binary) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
