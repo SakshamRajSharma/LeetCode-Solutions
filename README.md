@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0068-text-justification) |
+| [0073-set-matrix-zeroes](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Prefix Sum
 |  |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
 ## Greedy
 |  |
 | ------- |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [1796-second-largest-digit-in-a-string](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Stack
 |  |
