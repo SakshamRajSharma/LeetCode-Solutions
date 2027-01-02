@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0068-text-justification](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [0071-simplify-path](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0072-edit-distance) |
+| [0076-minimum-window-substring](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
 | [1796-second-largest-digit-in-a-string](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
 | [1796-second-largest-digit-in-a-string](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Stack
 |  |
@@ -155,4 +157,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0075-sort-colors) |
+## Sliding Window
+|  |
+| ------- |
+| [0076-minimum-window-substring](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
 <!---LeetCode Topics End-->
