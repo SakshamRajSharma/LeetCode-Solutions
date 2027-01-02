@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0068-text-justification](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Prefix Sum
 |  |
@@ -96,10 +97,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0075-sort-colors) |
 ## Quicksort
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0075-sort-colors) |
 ## Recursion
 |  |
 | ------- |
@@ -122,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0061-rotate-list](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0075-sort-colors) |
 ## Combinatorics
 |  |
 | ------- |
@@ -147,4 +151,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0071-simplify-path](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0071-simplify-path) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
