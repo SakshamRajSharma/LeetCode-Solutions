@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0065-valid-number](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0068-text-justification) |
+| [1796-second-largest-digit-in-a-string](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
@@ -129,4 +130,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+## Hash Table
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/SakshamRajSharma/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
